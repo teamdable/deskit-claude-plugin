@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "editio": {
+    "deskit": {
       "type": "http",
-      "url": "https://cms.editio.kr/api/v2/mcp"
+      "url": "https://cms.deskit.kr/api/v2/mcp"
     }
   }
 }

@@ -1,15 +1,15 @@
 {
-  "name": "editio",
-  "displayName": "editio",
-  "version": "1.0.1",
-  "description": "editio CMS 기사 검색, 원고와 기사 설정 수정, 송고와 데스크 검토",
+  "name": "deskit",
+  "displayName": "deskit",
+  "version": "1.0.2",
+  "description": "deskit CMS 기사 검색, 원고와 기사 설정 수정, 송고와 데스크 검토",
   "author": {
     "name": "Dable, Inc.",
     "email": "cms@dable.io",
-    "url": "https://editio.kr"
+    "url": "https://deskit.kr"
   },
-  "homepage": "https://editio.kr",
-  "repository": "https://github.com/teamdable/editio-claude-plugin",
+  "homepage": "https://deskit.kr",
+  "repository": "https://github.com/teamdable/deskit-claude-plugin",
   "license": "Apache-2.0",
   "keywords": [
     "cms",
@@ -18,8 +18,8 @@
     "editorial"
   ],
   "icon": "./assets/icon.png",
-  "documentationUrl": "https://cms.editio.kr/support",
-  "supportUrl": "https://cms.editio.kr/support",
-  "privacyPolicyUrl": "https://cms.editio.kr/privacy",
-  "termsOfServiceUrl": "https://cms.editio.kr/terms"
+  "documentationUrl": "https://cms.deskit.kr/support",
+  "supportUrl": "https://cms.deskit.kr/support",
+  "privacyPolicyUrl": "https://cms.deskit.kr/privacy",
+  "termsOfServiceUrl": "https://cms.deskit.kr/terms"
 }

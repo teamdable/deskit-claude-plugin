@@ -1,16 +1,16 @@
-# editio
+# deskit
 
-editio CMS를 쓰는 기자와 데스크가 Claude에서 기사를 검색하고, 원고를 쓰고 고치고, 송고와 데스크 검토까지 처리하는 플러그인입니다.
+deskit CMS를 쓰는 기자와 데스크가 Claude에서 기사를 검색하고, 원고를 쓰고 고치고, 송고와 데스크 검토까지 처리하는 플러그인입니다.
 CMS 화면과 같은 계정, 매체 권한, 원고와 저장 이력을 씁니다.
 
 ## 사용 조건
 
-- editio CMS 계정과 사용할 매체의 활성 소속
+- deskit CMS 계정과 사용할 매체의 활성 소속
 - 승인된 매체. 정지되었거나 체험 기간이 끝난 매체는 연결할 수 없습니다
 
 ## 연결
 
-Claude에서는 플러그인의 커넥터 탭이나 설정의 커넥터에서 editio를 연결합니다. Claude Code에서는 `/mcp`에서 editio를 선택해 인증합니다.
+Claude에서는 플러그인의 커넥터 탭이나 설정의 커넥터에서 deskit을 연결합니다. Claude Code에서는 `/mcp`에서 deskit을 선택해 인증합니다.
 CMS 로그인 화면에서 이메일과 비밀번호 또는 Google 계정으로 로그인한 뒤 매체와 허용할 작업을 고릅니다.
 
 연결 하나는 매체 하나에 속합니다.
@@ -29,19 +29,19 @@ CMS 로그인 화면에서 이메일과 비밀번호 또는 Google 계정으로 
 
 ## 데이터 처리
 
-- 플러그인에는 스킬 2개와 원격 MCP 서버 주소 `https://cms.editio.kr/api/v2/mcp` 하나만 들어 있습니다. 사용자 컴퓨터에서 실행하는 코드나 hook은 없습니다
-- 도구를 호출하면 결과로 원고, 기사 설정, 저장 이력, 송고와 검토 기록이 Claude에 전달됩니다. 플러그인은 editio 서버 밖으로 데이터를 보내지 않습니다
+- 플러그인에는 스킬 2개와 원격 MCP 서버 주소 `https://cms.deskit.kr/api/v2/mcp` 하나만 들어 있습니다. 사용자 컴퓨터에서 실행하는 코드나 hook은 없습니다
+- 도구를 호출하면 결과로 원고, 기사 설정, 저장 이력, 송고와 검토 기록이 Claude에 전달됩니다. 플러그인은 deskit 서버 밖으로 데이터를 보내지 않습니다
 - 로그인 정보는 CMS 화면에서만 입력하며 플러그인은 비밀번호나 인증 코드를 받지 않습니다
 - 연결은 30일 동안 유지됩니다. CMS의 연결된 앱에서 언제든 해제할 수 있으며, 해제해도 원고와 저장 이력은 삭제되지 않습니다
 
 ## 지원
 
-- 고객지원: https://cms.editio.kr/support
-- 개인정보처리방침: https://cms.editio.kr/privacy
-- 이용약관: https://cms.editio.kr/terms
+- 고객지원: https://cms.deskit.kr/support
+- 개인정보처리방침: https://cms.deskit.kr/privacy
+- 이용약관: https://cms.deskit.kr/terms
 
-플러그인 파일은 Apache-2.0 라이선스를 따릅니다. editio 서비스 이용은 이용약관을 따르며, editio 이름과 로고 사용권은 라이선스에 포함되지 않습니다.
+플러그인 파일은 Apache-2.0 라이선스를 따릅니다. deskit 서비스 이용은 이용약관을 따르며, deskit 이름과 로고 사용권은 라이선스에 포함되지 않습니다.
 
 ## English
 
-editio connects Claude to the editio newsroom CMS. Reporters and desk editors can search articles, read manuscripts and save history, save and edit drafts, set article metadata, submit manuscripts, and reject or approve them as the desk. Each connection uses the user's own CMS account, is bound to one media they belong to, and is limited to the permissions approved on the CMS consent page and to their CMS role. Publishing and scheduling are not available, and approval is not publication. The plugin contains two skills and one remote MCP server at `https://cms.editio.kr/api/v2/mcp`; it runs no local code. Tool results such as manuscripts, settings and history are returned to Claude only when a tool is called.
+deskit connects Claude to the deskit newsroom CMS. Reporters and desk editors can search articles, read manuscripts and save history, save and edit drafts, set article metadata, submit manuscripts, and reject or approve them as the desk. Each connection uses the user's own CMS account, is bound to one media they belong to, and is limited to the permissions approved on the CMS consent page and to their CMS role. Publishing and scheduling are not available, and approval is not publication. The plugin contains two skills and one remote MCP server at `https://cms.deskit.kr/api/v2/mcp`; it runs no local code. Tool results such as manuscripts, settings and history are returned to Claude only when a tool is called.
