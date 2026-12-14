@@ -23,14 +23,20 @@ CMS 로그인 화면에서 이메일과 비밀번호 또는 Google 계정으로 
 - 새 원고 저장, 초안의 제목과 일반 텍스트 문단 수정
 - 어깨제목, 부제목, 카테고리, 태그, 요약, 출처, 바이라인, 기사 유형, 제공 구분, 지면일 설정
 - 송고, 회수, 수정 재개, 데스크 반려와 승인
+- 발행, 예약, 예약 변경과 취소, 내림(데스크)
+- 통계, 인기 키워드, 광고 성과, 댓글 조회
+- 카테고리, 연재, 기사 기본값, 댓글 관리(데스크)
+- 사진 업로드와 본문 삽입, 대표 사진과 연재 설정
+- 메인 지면 기사 배치, 지난 배치와 조회수 조회(데스크)
 
-발행과 예약은 지원하지 않으며 승인은 발행이 아닙니다.
-사진, 표, 서식이 있는 문단은 수정하지 않고 그대로 둡니다.
+승인만으로는 발행되지 않습니다.
+지면 구성, 광고 설정, 구성원 권한은 CMS에서 합니다.
 
 ## 데이터 처리
 
 - 플러그인에는 스킬 2개와 원격 MCP 서버 주소 `https://cms.deskit.kr/api/v2/mcp` 하나만 들어 있습니다. 사용자 컴퓨터에서 실행하는 코드나 hook은 없습니다
-- 도구를 호출하면 결과로 원고, 기사 설정, 저장 이력, 송고와 검토 기록이 Claude에 전달됩니다. 플러그인은 deskit 서버 밖으로 데이터를 보내지 않습니다
+- 도구를 호출하면 결과로 원고, 기사 설정, 저장 이력, 송고와 검토 기록, 편집국 현황(통계, 조회수, 광고 성과, 댓글 본문, 변경 이력, 구성원 이름)이 Claude에 전달됩니다. 플러그인은 deskit 서버 밖으로 데이터를 보내지 않습니다
+- 사진 주소를 주면 deskit 서버가 그 주소에서 사진을 받아 옵니다
 - 로그인 정보는 CMS 화면에서만 입력하며 플러그인은 비밀번호나 인증 코드를 받지 않습니다
 - 연결은 30일 동안 유지됩니다. CMS의 연결된 앱에서 언제든 해제할 수 있으며, 해제해도 원고와 저장 이력은 삭제되지 않습니다
 
@@ -44,4 +50,4 @@ CMS 로그인 화면에서 이메일과 비밀번호 또는 Google 계정으로 
 
 ## English
 
-deskit connects Claude to the deskit newsroom CMS. Reporters and desk editors can search articles, read manuscripts and save history, save and edit drafts, set article metadata, submit manuscripts, and reject or approve them as the desk. Each connection uses the user's own CMS account, is bound to one media they belong to, and is limited to the permissions approved on the CMS consent page and to their CMS role. Publishing and scheduling are not available, and approval is not publication. The plugin contains two skills and one remote MCP server at `https://cms.deskit.kr/api/v2/mcp`; it runs no local code. Tool results such as manuscripts, settings and history are returned to Claude only when a tool is called.
+deskit connects Claude to the deskit newsroom CMS. Reporters and desk editors can search articles, read manuscripts and save history, save and edit drafts, set article metadata, submit manuscripts, and reject or approve them as the desk. Each connection uses the user's own CMS account, is bound to one media they belong to, and is limited to the permissions approved on the CMS consent page and to their CMS role. Desk editors can also publish, schedule and take down articles, upload photos, place articles on the main page and read newsroom statistics. Approval alone does not publish. The plugin contains two skills and one remote MCP server at `https://cms.deskit.kr/api/v2/mcp`; it runs no local code. Tool results such as manuscripts, settings and history are returned to Claude only when a tool is called.
