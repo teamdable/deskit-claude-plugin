@@ -1,7 +1,7 @@
 {
   "name": "deskit",
   "displayName": "deskit",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "deskit CMS 기사 검색, 원고와 기사 설정 수정, 송고와 데스크 검토, 발행과 예약, 편집국 통계와 관리",
   "author": {
     "name": "Dable, Inc.",
